@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Generated runtime artifacts
+/data/input/*
+!data/input/.gitkeep
+/data/intermediate/*
+/data/output/*
+!data/intermediate/.gitkeep
+!data/output/.gitkeep
+
+# Local tool caches
+.coverage
+.mypy_cache/
+.ruff_cache/
